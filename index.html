@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suara Karyawan Aqiqah86 — Evaluasi 2026 &amp; Arah Bisnis 2027</title>
+<style>
+  :root {
+    --navy: #0F2537;
+    --blue: #1E3A5F;
+    --teal: #0D7377;
+    --gold: #D4AF37;
+    --bg: #F1F5F9;
+    --card: #FFFFFF;
+    --text: #1E293B;
+    --muted: #64748B;
+    --border: #CBD5E1;
+    --danger: #DC2626;
+    --ok: #15803D;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 18px 12px 48px;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 700px; margin: 0 auto; }
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 60%, var(--teal) 100%);
+    color: #FFFFFF;
+    border-radius: 16px;
+    padding: 26px 24px 22px;
+    margin-bottom: 16px;
+    border-top: 6px solid var(--gold);
+    box-shadow: 0 8px 24px rgba(15, 37, 55, 0.14);
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(212, 175, 55, 0.22);
+    border: 1px solid var(--gold);
+    color: #FEF08A;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    padding: 3px 11px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .hero h1 { margin: 0 0 8px; font-size: 22px; line-height: 1.25; }
+  .hero p { margin: 0; font-size: 14px; color: #E2E8F0; }
+  .anon-box {
+    margin-top: 14px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(94, 234, 212, 0.6);
+    border-radius: 10px;
+    padding: 10px 13px;
+    font-size: 12.8px;
+    color: #CCFBF1;
+  }
+  .progress-wrap {
+    position: sticky;
+    top: 8px;
+    z-index: 20;
+    background: rgba(255,255,255,0.94);
+    backdrop-filter: blur(6px);
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+  .progress-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+  .progress-bar {
+    height: 7px;
+    background: #E2E8F0;
+    border-radius: 99px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--teal), #10B981);
+    transition: width 0.25s ease;
+  }
+  .card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 22px 20px;
+    margin-bottom: 16px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  }
+  .sec-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--navy);
+    border-left: 4px solid var(--teal);
+    padding-left: 11px;
+    margin: 0 0 4px;
+  }
+  .sec-sub {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin: 0 0 16px 15px;
+  }
+  .q { margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px dashed #E2E8F0; }
+  .q:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+  .qt {
+    display: block;
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 9px;
+    color: #0F172A;
+  }
+  .req { color: var(--danger); margin-left: 3px; }
+  .opt-list { display: flex; flex-direction: column; gap: 7px; }
+  .opt {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    font-size: 13.5px;
+    padding: 8px 11px;
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+    background: #F8FAFC;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .opt:hover { border-color: var(--teal); background: #F0FDFA; }
+  .opt input { margin-top: 3px; accent-color: var(--teal); transform: scale(1.1); flex-shrink: 0; }
+
+  .scale-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .scale-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+  }
+  .scale-grid.ten {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  @media (min-width: 540px) {
+    .scale-grid.ten { grid-template-columns: repeat(10, 1fr); }
+  }
+  .scale-item { position: relative; }
+  .scale-item input { position: absolute; opacity: 0; width: 100%; height: 100%; cursor: pointer; margin: 0; }
+  .scale-item span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    background: #F8FAFC;
+    border: 1.5px solid var(--border);
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 13.5px;
+    color: #334155;
+    transition: all 0.15s;
+  }
+  .scale-item input:checked + span {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #FFFFFF;
+    box-shadow: 0 3px 10px rgba(13, 115, 119, 0.28);
+  }
+
+  textarea, input[type="text"] {
+    width: 100%;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 13.8px;
+    color: var(--text);
+    background: #FFFFFF;
+    transition: border-color 0.15s;
+  }
+  textarea:focus, input[type="text"]:focus {
+    outline: none;
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(13, 115, 119, 0.12);
+  }
+  textarea { min-height: 90px; resize: vertical; }
+  .other-input { margin-top: 7px; font-size: 13px; }
+
+  .submit-wrap {
+    text-align: center;
+    margin-top: 8px;
+  }
+  .btn-submit {
+    background: linear-gradient(135deg, var(--teal), #0F766E);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 28px;
+    font-size: 15.5px;
+    font-weight: 800;
+    cursor: pointer;
+    width: 100%;
+    box-shadow: 0 6px 18px rgba(13, 115, 119, 0.3);
+    transition: transform 0.12s, opacity 0.15s;
+  }
+  .btn-submit:hover { opacity: 0.96; transform: translateY(-1px); }
+  .btn-submit:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+
+  .status-msg {
+    display: none;
+    margin-top: 14px;
+    padding: 14px 16px;
+    border-radius: 11px;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-align: left;
+  }
+  .status-msg.err { display: block; background: #FEF2F2; border: 1px solid #FECACA; color: #991B1B; }
+  .thank-you {
+    display: none;
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 36px 24px;
+    text-align: center;
+    border: 1px solid #BBF7D0;
+    box-shadow: 0 8px 24px rgba(15, 37, 55, 0.08);
+  }
+  .thank-you .icon {
+    width: 64px; height: 64px; margin: 0 auto 14px;
+    border-radius: 50%; background: #DCFCE7; color: var(--ok);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 32px; font-weight: 800;
+  }
+  .thank-you h2 { margin: 0 0 8px; color: var(--navy); font-size: 21px; }
+  .thank-you p { margin: 0 auto; max-width: 480px; color: #475569; font-size: 14px; }
+  .footer { text-align: center; margin-top: 20px; font-size: 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="hero-badge">Survei Internal Resmi • Aqiqah86 Group</div>
+    <h1>Suara Karyawan Aqiqah86<br>Evaluasi 2026 &amp; Arah Bisnis 2027</h1>
+    <p>Assalamu'alaikum rekan-rekan keluarga besar Aqiqah86. Owner ingin mendengar langsung kritik jujur, kendala lapangan, dan ide terbaik Anda untuk membawa Aqiqah86 jauh lebih maju &amp; sejahtera di 2027.</p>
+    <div class="anon-box">
+      <strong>🔒 Jaminan 100% Anonim:</strong> Form ini <strong>tidak merekam nama, email, maupun akun Anda</strong>. Silakan sampaikan masukan apa adanya secara jujur dan membangun (estimasi 5–7 menit).
+    </div>
+  </div>
+
+  <div class="progress-wrap" id="progressBox">
+    <div class="progress-top">
+      <span>Progres Pengisian (Wajib)</span>
+      <span id="progText">0 / 10 pertanyaan wajib terisi</span>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="progFill"></div></div>
+  </div>
+
+  <form id="surveyForm" novalidate>
+    <!-- BAGIAN 1 -->
+    <div class="card">
+      <div class="sec-title">Bagian 1 — Profil Singkat (Opsional)</div>
+      <div class="sec-sub">Hanya untuk memetakan perbaikan per lokasi kerja, bukan untuk melacak individu.</div>
+
+      <div class="q">
+        <label class="qt">1. Unit / Lokasi Kerja Anda saat ini:</label>
+        <div class="opt-list">
+          <label class="opt"><input type="radio" name="01_Unit_Kerja" value="Manajemen Pusat / HO (Ciputat)"> Manajemen Pusat / Head Office (Ciputat)</label>
+          <label class="opt"><input type="radio" name="01_Unit_Kerja" value="RPH 86"> RPH 86 (Rumah Potong Hewan)</label>
+          <label class="opt"><input type="radio" name="01_Unit_Kerja" value="Dapur Tangerang"> Dapur Tangerang</label>
+          <label class="opt"><input type="radio" name="01_Unit_Kerja" value="Dapur Sidoarjo"> Dapur Sidoarjo</label>
+          <label class="opt"><input type="radio" name="01_Unit_Kerja" value="Dapur Karawang"> Dapur Karawang</label>
+          <label class="opt"><input type="radio" name="01_Unit_Kerja" value="Memilih tidak menyebutkan"> Memilih tidak menyebutkan</label>
+        </div>
+      </div>
+
+      <div class="q">
+        <label class="qt">2. Masa kerja Anda di Aqiqah86:</label>
+        <div class="opt-list">
+          <label class="opt"><input type="radio" name="02_Masa_Kerja" value="Kurang dari 1 tahun"> Kurang dari 1 tahun</label>
+          <label class="opt"><input type="radio" name="02_Masa_Kerja" value="1 - 3 tahun"> 1 – 3 tahun</label>
+          <label class="opt"><input type="radio" name="02_Masa_Kerja" value="Lebih dari 3 tahun"> Lebih dari 3 tahun</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- BAGIAN 2 -->
+    <div class="card">
+      <div class="sec-title">Bagian 2 — Budaya Kerja &amp; Manajemen</div>
+      <div class="sec-sub">Pilih angka 1 (Sangat Tidak Setuju) sampai 5 (Sangat Setuju).</div>
+
+      <div class="q" data-req="03_Visi_Arahan">
+        <label class="qt">3. Visi, target kerja, dan arahan dari manajemen saat ini sudah jelas dan mudah dipahami.<span class="req">*</span></label>
+        <div class="scale-labels"><span>1 = Sangat Tidak Setuju</span><span>5 = Sangat Setuju</span></div>
+        <div class="scale-grid">
+          <label class="scale-item"><input type="radio" name="03_Visi_Arahan" value="1" required><span>1</span></label>
+          <label class="scale-item"><input type="radio" name="03_Visi_Arahan" value="2"><span>2</span></label>
+          <label class="scale-item"><input type="radio" name="03_Visi_Arahan" value="3"><span>3</span></label>
+          <label class="scale-item"><input type="radio" name="03_Visi_Arahan" value="4"><span>4</span></label>
+          <label class="scale-item"><input type="radio" name="03_Visi_Arahan" value="5"><span>5</span></label>
+        </div>
+      </div>
+
+      <div class="q" data-req="04_Terbuka_Kritik">
+        <label class="qt">4. Atasan dan manajemen terbuka menerima kritik, saran, serta masukan dari karyawan.<span class="req">*</span></label>
+        <div class="scale-labels"><span>1 = Sangat Tidak Setuju</span><span>5 = Sangat Setuju</span></div>
+        <div class="scale-grid">
+          <label class="scale-item"><input type="radio" name="04_Terbuka_Kritik" value="1" required><span>1</span></label>
+          <label class="scale-item"><input type="radio" name="04_Terbuka_Kritik" value="2"><span>2</span></label>
+          <label class="scale-item"><input type="radio" name="04_Terbuka_Kritik" value="3"><span>3</span></label>
+          <label class="scale-item"><input type="radio" name="04_Terbuka_Kritik" value="4"><span>4</span></label>
+          <label class="scale-item"><input type="radio" name="04_Terbuka_Kritik" value="5"><span>5</span></label>
+        </div>
+      </div>
+
+      <div class="q" data-req="05_Komunikasi_Divisi">
+        <label class="qt">5. Komunikasi dan kerja sama antar divisi/cabang (Pusat, CS, Marketing, RPH, Dapur, Logistik) berjalan lancar.<span class="req">*</span></label>
+        <div class="scale-labels"><span>1 = Sangat Tidak Setuju</span><span>5 = Sangat Setuju</span></div>
+        <div class="scale-grid">
+          <label class="scale-item"><input type="radio" name="05_Komunikasi_Divisi" value="1" required><span>1</span></label>
+          <label class="scale-item"><input type="radio" name="05_Komunikasi_Divisi" value="2"><span>2</span></label>
+          <label class="scale-item"><input type="radio" name="05_Komunikasi_Divisi" value="3"><span>3</span></label>
+          <label class="scale-item"><input type="radio" name="05_Komunikasi_Divisi" value="4"><span>4</span></label>
+          <label class="scale-item"><input type="radio" name="05_Komunikasi_Divisi" value="5"><span>5</span></label>
+        </div>
+      </div>
+
+      <div class="q" data-req="06_Beban_Kerja">
+        <label class="qt">6. Pembagian beban kerja, jam kerja, dan jumlah personel di unit saya sudah adil dan proporsional.<span class="req">*</span></label>
+        <div class="scale-labels"><span>1 = Sangat Tidak Setuju</span><span>5 = Sangat Setuju</span></div>
+        <div class="scale-grid">
+          <label class="scale-item"><input type="radio" name="06_Beban_Kerja" value="1" required><span>1</span></label>
+          <label class="scale-item"><input type="radio" name="06_Beban_Kerja" value="2"><span>2</span></label>
+          <label class="scale-item"><input type="radio" name="06_Beban_Kerja" value="3"><span>3</span></label>
+          <label class="scale-item"><input type="radio" name="06_Beban_Kerja" value="4"><span>4</span></label>
+          <label class="scale-item"><input type="radio" name="06_Beban_Kerja" value="5"><span>5</span></label>
+        </div>
+      </div>
+
+      <div class="q" data-req="07_Pelatihan_Skill">
+        <label class="qt">7. Perusahaan memberikan pelatihan, bimbingan, dan kesempatan berkembang yang memadai untuk pekerjaan saya.<span class="req">*</span></label>
+        <div class="scale-labels"><span>1 = Sangat Tidak Setuju</span><span>5 = Sangat Setuju</span></div>
+        <div class="scale-grid">
+          <label class="scale-item"><input type="radio" name="07_Pelatihan_Skill" value="1" required><span>1</span></label>
+          <label class="scale-item"><input type="radio" name="07_Pelatihan_Skill" value="2"><span>2</span></label>
+          <label class="scale-item"><input type="radio" name="07_Pelatihan_Skill" value="3"><span>3</span></label>
+          <label class="scale-item"><input type="radio" name="07_Pelatihan_Skill" value="4"><span>4</span></label>
+          <label class="scale-item"><input type="radio" name="07_Pelatihan_Skill" value="5"><span>5</span></label>
+        </div>
+      </div>
+
+      <div class="q" data-req="08_Kesejahteraan">
+        <label class="qt">8. Fasilitas kerja, kesejahteraan, dan apresiasi atas hasil kerja di Aqiqah86 sudah baik.<span class="req">*</span></label>
+        <div class="scale-labels"><span>1 = Sangat Tidak Setuju</span><span>5 = Sangat Setuju</span></div>
+        <div class="scale-grid">
+          <label class="scale-item"><input type="radio" name="08_Kesejahteraan" value="1" required><span>1</span></label>
+          <label class="scale-item"><input type="radio" name="08_Kesejahteraan" value="2"><span>2</span></label>
+          <label class="scale-item"><input type="radio" name="08_Kesejahteraan" value="3"><span>3</span></label>
+          <label class="scale-item"><input type="radio" name="08_Kesejahteraan" value="4"><span>4</span></label>
+          <label class="scale-item"><input type="radio" name="08_Kesejahteraan" value="5"><span>5</span></label>
+        </div>
+      </div>
+
+      <div class="q" data-req="09_eNPS">
+        <label class="qt">9. Dari skala 1 sampai 10, seberapa besar kemungkinan Anda merekomendasikan Aqiqah86 sebagai tempat bekerja yang baik kepada teman atau saudara?<span class="req">*</span></label>
+        <div class="scale-labels"><span>1 = Sangat Tidak Mungkin</span><span>10 = Sangat Mungkin</span></div>
+        <div class="scale-grid ten">
+          <label class="scale-item"><input type="radio" name="09_eNPS" value="1" required><span>1</span></label>
+          <label class="scale-item"><input type="radio" name="09_eNPS" value="2"><span>2</span></label>
+          <label class="scale-item"><input type="radio" name="09_eNPS" value="3"><span>3</span></label>
+          <label class="scale-item"><input type="radio" name="09_eNPS" value="4"><span>4</span></label>
+          <label class="scale-item"><input type="radio" name="09_eNPS" value="5"><span>5</span></label>
+          <label class="scale-item"><input type="radio" name="09_eNPS" value="6"><span>6</span></label>
+          <label class="scale-item"><input type="radio" name="09_eNPS" value="7"><span>7</span></label>
+          <label class="scale-item"><input type="radio" name="09_eNPS" value="8"><span>8</span></label>
+          <label class="scale-item"><input type="radio" name="09_eNPS" value="9"><span>9</span></label>
+          <label class="scale-item"><input type="radio" name="09_eNPS" value="10"><span>10</span></label>
+        </div>
+      </div>
+    </div>
+
+    <!-- BAGIAN 3 -->
+    <div class="card">
+      <div class="sec-title">Bagian 3 — Kritik Jujur untuk Manajemen &amp; Hambatan Kerja</div>
+      <div class="sec-sub">Sampaikan kondisi lapangan secara terbuka agar bisa diperbaiki di 2027.</div>
+
+      <div class="q" data-req="10_Hambatan">
+        <label class="qt">10. Menurut Anda, apa 3 hambatan terbesar dalam pekerjaan sehari-hari saat ini? (Boleh pilih lebih dari satu)<span class="req">*</span></label>
+        <div class="opt-list">
+          <label class="opt"><input type="checkbox" name="10_Hambatan" value="SOP / alur kerja belum jelas atau sering berubah"> SOP / alur kerja belum jelas atau sering berubah</label>
+          <label class="opt"><input type="checkbox" name="10_Hambatan" value="Komunikasi antar divisi / cabang kurang cepat"> Komunikasi antar divisi / cabang kurang cepat</label>
+          <label class="opt"><input type="checkbox" name="10_Hambatan" value="Beban kerja menumpuk / kurang personel di jam sibuk"> Beban kerja menumpuk / kurang personel di jam sibuk</label>
+          <label class="opt"><input type="checkbox" name="10_Hambatan" value="Sistem / aplikasi kerja (AqiqahUP, pelaporan, order) kurang praktis"> Sistem / aplikasi kerja (AqiqahUP, pelaporan, order) kurang praktis</label>
+          <label class="opt"><input type="checkbox" name="10_Hambatan" value="Masalah bahan baku, stok, atau kualitas pasokan"> Masalah bahan baku, stok, atau kualitas pasokan</label>
+          <label class="opt"><input type="checkbox" name="10_Hambatan" value="Peralatan / fasilitas kerja kurang memadai atau sering rusak"> Peralatan / fasilitas kerja kurang memadai atau sering rusak</label>
+          <label class="opt"><input type="checkbox" name="10_Hambatan" value="Sistem insentif, lembur, atau jenjang karier kurang jelas"> Sistem insentif, lembur, atau jenjang karier kurang jelas</label>
+          <label class="opt"><input type="checkbox" name="10_Hambatan" value="Kurangnya pelatihan / peningkatan skill tim"> Kurangnya pelatihan / peningkatan skill tim</label>
+        </div>
+        <input type="text" class="other-input" id="hambatanLain" placeholder="Lainnya (opsional, tulis jika ada hambatan lain)...">
+      </div>
+
+      <div class="q" data-req="11_Kritik_Manajemen">
+        <label class="qt">11. Kritik Terbuka untuk Manajemen: Kebijakan, keputusan, atau kebiasaan manajemen apa yang menurut Anda paling perlu segera diperbaiki atau dihentikan di tahun 2027?<span class="req">*</span></label>
+        <textarea name="11_Kritik_Manajemen" required placeholder="Tulis sejujurnya di sini. Identitas Anda 100% dirahasiakan..."></textarea>
+      </div>
+
+      <div class="q">
+        <label class="qt">12. Hal baik apa dari manajemen dan budaya Aqiqah86 saat ini yang menurut Anda wajib dipertahankan?</label>
+        <textarea name="12_Hal_Baik" placeholder="Tulis hal positif yang sudah berjalan baik..."></textarea>
+      </div>
+    </div>
+
+    <!-- BAGIAN 4 -->
+    <div class="card">
+      <div class="sec-title">Bagian 4 — Suara Lapangan: Operasional, Efisiensi &amp; Sistem</div>
+      <div class="sec-sub">Masukan praktis dari tempat Anda bekerja setiap hari.</div>
+
+      <div class="q">
+        <label class="qt">13. Di unit tempat Anda bekerja, di titik mana paling sering terjadi pemborosan (waktu, bahan baku, kemasan, ongkir, atau selisih stok) dan bagaimana saran Anda untuk memperbaikinya?</label>
+        <textarea name="13_Efisiensi_Pemborosan" placeholder="Contoh: bahan baku sering tersisa, proses kirim bolak-balik, dsb..."></textarea>
+      </div>
+
+      <div class="q">
+        <label class="qt">14. Bagaimana pengalaman Anda menggunakan sistem/aplikasi kerja saat ini (misal AqiqahUP, pencatatan order/keuangan)? Fitur atau perbaikan apa yang paling Anda butuhkan?</label>
+        <textarea name="14_Sistem_Aplikasi" placeholder="Tulis kendala atau saran fitur yang membantu pekerjaan Anda..."></textarea>
+      </div>
+    </div>
+
+    <!-- BAGIAN 5 -->
+    <div class="card">
+      <div class="sec-title">Bagian 5 — Arah Bisnis &amp; Masa Depan Aqiqah86 (2027–2029)</div>
+      <div class="sec-sub">Kami sangat menghargai pengamatan Anda terhadap pelanggan dan ide pertumbuhan.</div>
+
+      <div class="q">
+        <label class="qt">15. Menurut pengamatan Anda, mengapa calon pelanggan kadang ragu, batal order, atau memilih kompetitor? (Boleh pilih lebih dari satu)</label>
+        <div class="opt-list">
+          <label class="opt"><input type="checkbox" name="15_Alasan_Batal" value="Harga paket terasa lebih mahal dibanding kompetitor"> Harga paket terasa lebih mahal dibanding kompetitor</label>
+          <label class="opt"><input type="checkbox" name="15_Alasan_Batal" value="Ongkos kirim / aturan pengiriman kurang fleksibel"> Ongkos kirim / aturan pengiriman kurang fleksibel</label>
+          <label class="opt"><input type="checkbox" name="15_Alasan_Batal" value="Variasi menu masakan atau pilihan paket kurang beragam"> Variasi menu masakan atau pilihan paket kurang beragam</label>
+          <label class="opt"><input type="checkbox" name="15_Alasan_Batal" value="Tampilan kemasan (packaging) kurang menarik"> Tampilan kemasan (packaging) kurang menarik</label>
+          <label class="opt"><input type="checkbox" name="15_Alasan_Batal" value="Respon CS / proses pemesanan kurang cepat"> Respon CS / proses pemesanan kurang cepat</label>
+          <label class="opt"><input type="checkbox" name="15_Alasan_Batal" value="Promo / iklan kurang menarik atau kurang menjangkau target"> Promo / iklan kurang menarik atau kurang menjangkau target</label>
+        </div>
+        <input type="text" class="other-input" id="batalLain" placeholder="Lainnya (opsional)...">
+      </div>
+
+      <div class="q">
+        <label class="qt">16. Menurut Anda, arah bisnis atau inovasi apa yang paling potensial untuk membesarkan Aqiqah86 di 2027? (Boleh pilih lebih dari satu)</label>
+        <div class="opt-list">
+          <label class="opt"><input type="checkbox" name="16_Peluang_2027" value="Memperkuat paket Aqiqah ekonomis / fleksibel sesuai daya beli"> Memperkuat paket Aqiqah ekonomis / fleksibel sesuai daya beli</label>
+          <label class="opt"><input type="checkbox" name="16_Peluang_2027" value="Mengembangkan lini Catering harian / nasi box syukuran / acara kantor"> Mengembangkan lini Catering harian / nasi box syukuran / acara kantor</label>
+          <label class="opt"><input type="checkbox" name="16_Peluang_2027" value="Memperkuat program Qurban & olahan daging siap saji (frozen/ready-to-eat)"> Memperkuat program Qurban &amp; olahan daging siap saji (frozen/ready-to-eat)</label>
+          <label class="opt"><input type="checkbox" name="16_Peluang_2027" value="Memperluas cabang / dapur baru di kota-kota potensial"> Memperluas cabang / dapur baru di kota-kota potensial</label>
+          <label class="opt"><input type="checkbox" name="16_Peluang_2027" value="Meningkatkan kualitas rasa, kemasan, dan layanan premium"> Meningkatkan kualitas rasa, kemasan, dan layanan premium</label>
+          <label class="opt"><input type="checkbox" name="16_Peluang_2027" value="Memperkuat program referral & repeat order pelanggan lama"> Memperkuat program referral &amp; repeat order pelanggan lama</label>
+        </div>
+        <input type="text" class="other-input" id="peluangLain" placeholder="Ide arah bisnis lainnya (opsional)...">
+      </div>
+
+      <div class="q">
+        <label class="qt">17. Jelaskan singkat ide produk, perbaikan layanan, atau strategi pemasaran yang menurut Anda bisa membuat Aqiqah86 menang di tahun 2027:</label>
+        <textarea name="17_Ide_Strategi" placeholder="Bagikan ide terbaik Anda..."></textarea>
+      </div>
+
+      <div class="q" data-req="18_Pesan_Owner">
+        <label class="qt">18. Pesan Langsung ke Owner: Jika Anda menjadi Owner Aqiqah86 selama satu hari, 1 perubahan paling penting apa yang akan Anda lakukan pertama kali agar perusahaan jauh lebih maju dan karyawan makin sejahtera?<span class="req">*</span></label>
+        <textarea name="18_Pesan_Owner" required placeholder="Jawaban Anda akan dibaca langsung oleh Owner..."></textarea>
+      </div>
+
+      <div class="submit-wrap">
+        <button type="submit" class="btn-submit" id="submitBtn">Kirim Masukan Secara Anonim</button>
+        <div class="status-msg" id="statusMsg"></div>
+      </div>
+    </div>
+  </form>
+
+  <div class="thank-you" id="thankYou">
+    <div class="icon">✓</div>
+    <h2>Terima Kasih Atas Masukan Anda!</h2>
+    <p>Jawaban Anda telah berhasil dikirim secara <strong>100% anonim</strong>. Seluruh kritik, saran, dan ide Anda akan dibaca langsung oleh Owner sebagai dasar perbaikan manajemen dan arah bisnis Aqiqah86 di tahun 2027.</p>
+    <p style="margin-top:14px; font-size:12.5px; color:#64748B;">Anda sudah boleh menutup halaman ini.</p>
+  </div>
+
+  <div class="footer">Aqiqah86 Group • Survei Internal Anonim 2026–2027</div>
+</div>
+
+<script>
+(function() {
+  const ENDPOINT = "https://formsubmit.co/ajax/rudyfebrianto7@gmail.com";
+  const form = document.getElementById("surveyForm");
+  const btn = document.getElementById("submitBtn");
+  const statusMsg = document.getElementById("statusMsg");
+  const progText = document.getElementById("progText");
+  const progFill = document.getElementById("progFill");
+
+  const reqKeys = [
+    "03_Visi_Arahan","04_Terbuka_Kritik","05_Komunikasi_Divisi",
+    "06_Beban_Kerja","07_Pelatihan_Skill","08_Kesejahteraan",
+    "09_eNPS","10_Hambatan","11_Kritik_Manajemen","18_Pesan_Owner"
+  ];
+
+  function countAnswered() {
+    let done = 0;
+    for (const k of reqKeys) {
+      if (k === "10_Hambatan") {
+        const checked = form.querySelectorAll('input[name="10_Hambatan"]:checked').length;
+        const other = document.getElementById("hambatanLain").value.trim();
+        if (checked > 0 || other.length > 0) done++;
+      } else if (k === "11_Kritik_Manajemen" || k === "18_Pesan_Owner") {
+        const el = form.querySelector(`[name="${k}"]`);
+        if (el && el.value.trim().length > 0) done++;
+      } else {
+        if (form.querySelector(`input[name="${k}"]:checked`)) done++;
+      }
+    }
+    return done;
+  }
+
+  function updateProgress() {
+    const done = countAnswered();
+    progText.textContent = `${done} / ${reqKeys.length} pertanyaan wajib terisi`;
+    progFill.style.width = `${Math.round((done / reqKeys.length) * 100)}%`;
+  }
+
+  form.addEventListener("input", updateProgress);
+  form.addEventListener("change", updateProgress);
+  updateProgress();
+
+  function getChecked(name, otherId) {
+    const vals = Array.from(form.querySelectorAll(`input[name="${name}"]:checked`)).map(e => e.value);
+    const other = otherId ? document.getElementById(otherId).value.trim() : "";
+    if (other) vals.push("Lainnya: " + other);
+    return vals.join("; ");
+  }
+
+  function getRadio(name) {
+    const el = form.querySelector(`input[name="${name}"]:checked`);
+    return el ? el.value : "-";
+  }
+
+  form.addEventListener("submit", async function(e) {
+    e.preventDefault();
+    statusMsg.className = "status-msg";
+    statusMsg.textContent = "";
+
+    // Validate required
+    for (const k of reqKeys) {
+      let ok = false;
+      if (k === "10_Hambatan") {
+        ok = getChecked("10_Hambatan", "hambatanLain").length > 0;
+      } else if (k === "11_Kritik_Manajemen" || k === "18_Pesan_Owner") {
+        ok = form.querySelector(`[name="${k}"]`).value.trim().length > 0;
+      } else {
+        ok = !!form.querySelector(`input[name="${k}"]:checked`);
+      }
+      if (!ok) {
+        const box = form.querySelector(`[data-req="${k}"]`);
+        if (box) box.scrollIntoView({ behavior: "smooth", block: "center" });
+        statusMsg.className = "status-msg err";
+        statusMsg.textContent = "Mohon lengkapi semua pertanyaan bertanda bintang merah (*) terlebih dahulu.";
+        return;
+      }
+    }
+
+    btn.disabled = true;
+    btn.textContent = "Mengirim masukan...";
+
+    const now = new Date().toLocaleString("id-ID", { timeZone: "Asia/Jakarta" });
+    const payload = {
+      _subject: "[Suara Karyawan Aqiqah86] Masukan Anonim Baru",
+      _template: "table",
+      _captcha: "false",
+      "00_Waktu_WIB": now,
+      "01_Unit_Kerja": getRadio("01_Unit_Kerja"),
+      "02_Masa_Kerja": getRadio("02_Masa_Kerja"),
+      "03_Visi_Arahan_1-5": getRadio("03_Visi_Arahan"),
+      "04_Terbuka_Kritik_1-5": getRadio("04_Terbuka_Kritik"),
+      "05_Komunikasi_Divisi_1-5": getRadio("05_Komunikasi_Divisi"),
+      "06_Beban_Kerja_1-5": getRadio("06_Beban_Kerja"),
+      "07_Pelatihan_Skill_1-5": getRadio("07_Pelatihan_Skill"),
+      "08_Kesejahteraan_1-5": getRadio("08_Kesejahteraan"),
+      "09_eNPS_1-10": getRadio("09_eNPS"),
+      "10_Hambatan_Kerja": getChecked("10_Hambatan", "hambatanLain"),
+      "11_Kritik_Manajemen": form.querySelector('[name="11_Kritik_Manajemen"]').value.trim(),
+      "12_Hal_Baik_Dipertahankan": form.querySelector('[name="12_Hal_Baik"]').value.trim() || "-",
+      "13_Efisiensi_Pemborosan": form.querySelector('[name="13_Efisiensi_Pemborosan"]').value.trim() || "-",
+      "14_Sistem_Aplikasi": form.querySelector('[name="14_Sistem_Aplikasi"]').value.trim() || "-",
+      "15_Alasan_Pelanggan_Batal": getChecked("15_Alasan_Batal", "batalLain") || "-",
+      "16_Peluang_Bisnis_2027": getChecked("16_Peluang_2027", "peluangLain") || "-",
+      "17_Ide_Strategi_2027": form.querySelector('[name="17_Ide_Strategi"]').value.trim() || "-",
+      "18_Pesan_Ke_Owner": form.querySelector('[name="18_Pesan_Owner"]').value.trim()
+    };
+
+    try {
+      const res = await fetch(ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && (data.success === "true" || data.success === true || res.status === 200)) {
+        form.style.display = "none";
+        document.getElementById("progressBox").style.display = "none";
+        document.getElementById("thankYou").style.display = "block";
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        throw new Error(data.message || "Gagal mengirim, mohon coba lagi.");
+      }
+    } catch (err) {
+      btn.disabled = false;
+      btn.textContent = "Kirim Masukan Secara Anonim";
+      statusMsg.className = "status-msg err";
+      statusMsg.textContent = "Gagal mengirim masukan (" + err.message + "). Pastikan koneksi internet aktif lalu coba klik kirim sekali lagi.";
+    }
+  });
+})();
+</script>
+</body>
+</html>
